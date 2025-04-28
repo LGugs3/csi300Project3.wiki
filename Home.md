@@ -1,1 +1,1 @@
-Welcome to the csi300Project3 wiki!
+Welcome to the CSI300 Project 3 wiki!
