@@ -1,3 +1,9 @@
+## Starting The Project
+
+- run `startProj.ps1` in any powershell instance
+- To stop, either close the powershell instance or press ctrl + C a couple times and give it ~30 seconds.
+
+---
 ## Logging In
 
 - Go to the website.
