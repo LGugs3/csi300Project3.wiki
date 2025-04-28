@@ -1,1 +1,1 @@
-Welcome to the CSI300 Project 3 wiki!
+Welcome to the CSI300 Project 3 wiki! If you want to figure out how to use the website, please follow the User Guide.
