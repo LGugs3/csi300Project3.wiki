@@ -1,5 +1,3 @@
-# User Guide
-
 ## Logging In
 
 - Go to the website.
